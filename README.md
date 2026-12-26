@@ -1,6 +1,6 @@
 <h1>Hi, I'm Konrad</h1>
 
-I study **Business Economics and Data Science at the University of Chicago** (class of 2029) and I'm **VP & Tech Lead of AIUC**, UChicago's AI club. I build products with AI coding agents, ship them to real users, and keep improving them from what those users do. Before that: internships at BCG, EY and VeloBank in Warsaw.
+I study **Business Economics, Data Science, and Music at the University of Chicago** (class of 2029) and I'm **VP & Tech Lead of AIUC**, UChicago's AI club. I build products with AI coding agents, ship them to real users, and keep improving them from what those users do. Before that: internships at BCG, EY and VeloBank in Warsaw.
 
 **Looking for:** summer 2027 internships in growth, product or strategy.
 
